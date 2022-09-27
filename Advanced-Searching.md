@@ -10,8 +10,20 @@ As mentioned above, searching for `this that` will look for any note that includ
 ## Wildcards
 You can use a `?` to represent any single character and a `*` to represent any number of characters.
 
-## Title Only Searching
-To search just the title of notes, prefix the search term with `title:`. For example, searching for `title:this` will look for notes that include `this` in the title.
+## Field Searching
+There are 4 fields that can be searched:
 
-## Content Only Searching
-To search just the content of notes, prefix the search term with `content:`.
+- title
+- content
+- tags
+- last_modified
+
+By default, if you don't specify a field to be searched, `title`, `content` and `tags` are searched. Alternatively you can search specific fields by prefixing the search term with the field name and a semi-colon. Examples:
+
+- `title:holiday`
+- `content:"project plan"`
+- `tags:personal AND title:holiday`
+- `tags:work AND project` < This is equivalent to `tags:work AND (title:project OR content:project OR tags:project)`
+- `last_modified:today`
+- `last_modified:20220131`
+- `tags:work AND last_modified:[20220101 to 20220131]`
