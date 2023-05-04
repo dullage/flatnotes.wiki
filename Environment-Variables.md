@@ -48,10 +48,10 @@ I recommend using a password generator to generate random 32 character string.
 
 Required when `FLATNOTES_AUTH_TYPE` is `totp`. Not applicable for other authentication types.
 
-## PORT
+## PUID & GUID
 
-This is applicable to the Docker image only.
+These are applicable to the Docker image only.
 
-Controls the port flatnotes binds to *inside* the container. This is useful in environments where port 80 is considered privalidged even inside a container environment (see the conversation on [this issue](https://github.com/Dullage/flatnotes/issues/28)).
+They allow you to specify the user and group that flatnotes will run as inside the Docker container. This is useful to avoid permission issues when mounting a directory from the host.
 
-Defaults to 80.
+Both default to `1000`.
