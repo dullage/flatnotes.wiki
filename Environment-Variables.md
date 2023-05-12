@@ -18,6 +18,8 @@ Defaults to `password` if not provided.
 
 To use the `totp` authentication type you will also need to supply a `FLATNOTES_TOTP_KEY` (see below). Upon startup, flatnotes will print a QR code which can be used to add flatnotes to an authentication app such as Authy or Google Authenticator. Docker users can view this QR code by looking at the containers logs e.g. `docker logs flatnotes`.
 
+If for any reason you are unable to scan the QR code, you can also manually enter the secret key into your authentication app. This will be printed underneath the QR code in the logs.
+
 When using the API with totp enabled, you'll need to append the current totp code to your password (e.g. `changeMe!123456`) when calling the `/api/token` endpoint.
 
 ## FLATNOTES_USERNAME & FLATNOTES_PASSWORD
