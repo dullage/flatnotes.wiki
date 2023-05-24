@@ -1,4 +1,4 @@
-You can "tag" an issue by using a hashtag anywhere in the content of a note. For example, a note with the following content would be tagged with `personal` and `holiday`:
+You can "tag" an issue by using a hashtag anywhere in the content of a note as long as it's not within a code block. For example, a note with the following content would be tagged with `personal` and `holiday`:
 
 ```markdown
 # Holiday Ideas
