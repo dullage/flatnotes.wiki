@@ -2,7 +2,7 @@
 
 The path to the directory in which notes are/should be stored.
 
-Required when not using the Docker image. Defaults to `/app/data` (within the container) when using the Docker image.
+Required when not using the Docker image. Defaults to `/data` (within the container) when using the Docker image.
 
 ## FLATNOTES_AUTH_TYPE
 
