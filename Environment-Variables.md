@@ -27,7 +27,7 @@ When using the API with totp enabled, you'll need to append the current totp cod
 
 The username and password used to access flatnotes.
 
-Required when `FLATNOTES_AUTH_TYPE` is set to `password` or `totp`. Not applicable when `FLATNOTES_AUTH_TYPE` is set to `none`.
+Required when `FLATNOTES_AUTH_TYPE` is set to `password` or `totp`. Not applicable when `FLATNOTES_AUTH_TYPE` is set to `none` or `read_only`.
 
 ## FLATNOTES_SECRET_KEY
 
@@ -35,7 +35,7 @@ The secret key used to generate access tokens. Changing this will invalidate all
 
 I recommend using a password generator to generate random 32 character string.
 
-Required.
+Required when `FLATNOTES_AUTH_TYPE` is set to `password` or `totp`. Not applicable when `FLATNOTES_AUTH_TYPE` is set to `none` or `read_only`.
 
 ## FLATNOTES_SESSION_EXPIRY_DAYS
 
