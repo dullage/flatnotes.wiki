@@ -35,13 +35,18 @@ The first option is to choose not to. This frees you from the burden of organisa
 Additionally you are able to tag notes by using a hashtag anywhere in the note content e.g. #work. Tags are indexed separately from the rest of the content and so can be searched separately either by using the field prefix e.g. "tags:work" or using the hashtag shortcut e.g. "#work".
 
 ### What types of authentication are supported?
-There are 3 types:
+There are 4 types:
 
 - None = No authentication, the site is open to anyone with access.
+- Read Only = As above but note creation, modification and deletion is disabled. Useful if you want to use flatnotes as a blog or for documentation.
 - Password = The site is protected by a username and password.
-- TOTP = In addition to a username and password, the site is also protected by a time based one-time-password.
+- TOTP = In addition to a username and password, the site is also protected by a time-based one-time-password.
 
 See the [Environment Variables](https://github.com/Dullage/flatnotes/wiki/Environment-Variables) article in the wiki for more information.
+
+### Is there a mode whereby notes can be read by anyone but only created, modified or deleted by an authenticated user?
+
+There isn't a single authentication mode for this but there's nothing stopping you from running 2 instances of flatnotes on the same directory of notes. One could be in Password/TOTP mode and the other in Read Only mode.
 
 ### What file extensions are supported?
 
