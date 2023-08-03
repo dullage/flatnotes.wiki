@@ -9,6 +9,7 @@ Required when not using the Docker image. Defaults to `/data` (within the contai
 There are currently 3 types of authentication supported:
 
 - `none` - No authentication.
+- `read_only` - As above but note creation, modification and deletion is disabled. Useful if you want to use flatnotes as a blog or for documentation.
 - `password` - A username and password is required to access flatnotes. See `FLATNOTES_USERNAME` and `FLATNOTES_PASSWORD` below.
 - `totp` - In addition to a username and password, a time based one-time-password is also required to access flatnotes.
 
