@@ -58,3 +58,5 @@ These are applicable to the Docker image only.
 They allow you to specify the user and group that flatnotes will run as inside the Docker container. This is useful to avoid permission issues when mounting a directory from the host.
 
 Both default to `1000`.
+
+Values are ignored if the container is not run as root (e.g. when using the docker `--user` flag).
