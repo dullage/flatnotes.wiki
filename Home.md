@@ -33,7 +33,7 @@ Yes. The docs are available at the `/docs` endpoint. See [demo.flatnotes.io/docs
 ### If there aren't any folders, how to I organise my notes?
 The first option is to choose not to. This frees you from the burden of organisation. You can then rely on flatnotes' powerful search functionality to find the note you are looking for. 
 
-Additionally you are able to tag notes by using a hashtag anywhere in the note content e.g. #work. Tags are indexed separately from the rest of the content and so can be searched separately either by using the field prefix e.g. "tags:work" or using the hashtag shortcut e.g. "#work".
+Additionally, you are able to tag notes by using a hashtag anywhere in the note content e.g. #work. Tags are indexed separately from the rest of the content and so can be searched separately either by using the field prefix e.g. "tags:work" or using the hashtag shortcut e.g. "#work".
 
 ### What types of authentication are supported?
 There are 4 types:
