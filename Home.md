@@ -52,3 +52,7 @@ There isn't a single authentication mode for this but there's nothing stopping y
 ### What file extensions are supported?
 
 flatnotes will store all new notes with the extension `.md`. For any existing files to be picked up by flatnotes they also need to use the extension `.md`. See [#50](https://github.com/Dullage/flatnotes/issues/50) for further detail.
+
+### How can I link to other notes?
+
+The easiest way is to use wikilink-styled links. To do this simply reference the note name in double square brackets e.g. `[[My Note]]` will render a link to a note called "My Note".
