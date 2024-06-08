@@ -51,6 +51,12 @@ I recommend using a password generator to generate random 32 character string.
 
 Required when `FLATNOTES_AUTH_TYPE` is `totp`. Not applicable for other authentication types.
 
+## FLATNOTES_PORT
+
+Applicable to the Docker image only.
+
+Defines the port flatnotes will bind to _inside_ the container.
+
 ## PUID & PGID
 
 These are applicable to the Docker image only.
