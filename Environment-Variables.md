@@ -57,6 +57,8 @@ Applicable to the Docker image only.
 
 Defines the port flatnotes will bind to _inside_ the container.
 
+Defaults to `8080` if not provided.
+
 ## PUID & PGID
 
 These are applicable to the Docker image only.
