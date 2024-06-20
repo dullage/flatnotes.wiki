@@ -51,6 +51,20 @@ I recommend using a password generator to generate random 32 character string.
 
 Required when `FLATNOTES_AUTH_TYPE` is `totp`. Not applicable for other authentication types.
 
+## FLATNOTES_PATH_PREFIX
+
+Useful if you want to host flatnotes at a sub-path on your domain (e.g. www.example.com/flatnotes).
+
+Value must start with a `/` but not end with one e.g. `/flatnotes`.
+
+Defaults to no prefix if not provided.
+
+## FLATNOTES_HIDE_RECENTLY_MODIFIED
+
+If set to `true`, hides the 'Recently Modified' area on the home page.
+
+Defaults to `false` (show recently modified).
+
 ## FLATNOTES_PORT
 
 Applicable to the Docker image only.
