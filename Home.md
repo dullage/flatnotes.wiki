@@ -6,6 +6,7 @@ Welcome to the flatnotes wiki!
 - [Environment Variables](Environment-Variables)
 - [Tagging](Tagging)
 - [Image Support](Image-Support)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 ## FAQs
 
