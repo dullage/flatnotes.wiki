@@ -9,7 +9,11 @@
 ## Note - Edit Mode
 
 `CTRL-Enter` - Save changes.
+
 `ESC` - Exit edit mode.
+
 `CTRL-B` - Bold.
+
 `CTRL-I` - Italic.
+
 `CTRL-S` - Strike-through.
