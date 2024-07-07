@@ -1,5 +1,3 @@
-# Keyboard Shortcuts
-
 ## Global
 
 `/` - Search notes. Disabled when focus is on a text input.
