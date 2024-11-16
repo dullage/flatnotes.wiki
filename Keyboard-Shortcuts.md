@@ -8,12 +8,12 @@
 
 ## Note - Edit Mode
 
-`CTRL-Enter` - Save changes.
+`CTRL-Enter` / `CMD-Enter`- Save changes.
 
 `ESC` - Exit edit mode.
 
-`CTRL-B` - Bold.
+`CTRL-B` / `CMD-B` - Bold.
 
-`CTRL-I` - Italic.
+`CTRL-I` / `CMD-I` - Italic.
 
 `CTRL-S` - Strike-through.
