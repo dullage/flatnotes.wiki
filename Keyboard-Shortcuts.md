@@ -6,6 +6,7 @@
 
 `CTRL+SHIFT+H` / `CMD+SHIFT+H` - Go home.
 
+🚨Note: Sadly, due to an issue on Chrome, the New Note and Home shortcuts may need to change.
 
 ## Note - View Mode
 
