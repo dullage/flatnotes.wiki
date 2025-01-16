@@ -6,6 +6,7 @@
 
 `CTRL+SHIFT+H` / `CMD+SHIFT+H` - Go home.
 
+
 ## Note - View Mode
 
 `e` - Switch edit mode on.
