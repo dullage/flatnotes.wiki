@@ -2,11 +2,9 @@
 
 `/` - Search notes. Disabled when focus is on a text input.
 
-`CTRL+SHIFT+N` / `CMD+SHIFT+N` - Create a new note.
+`CTRL+ALT+N` / `CMD+OPT+N` - Create a new note.
 
-`CTRL+SHIFT+H` / `CMD+SHIFT+H` - Go home.
-
-🚨Note: Sadly, due to an issue on Chrome, the New Note and Home shortcuts may need to change.
+`CTRL+ALT+H` / `CMD+OPT+H` - Go home.
 
 ## Note - View Mode
 
