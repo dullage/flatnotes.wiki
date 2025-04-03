@@ -108,6 +108,15 @@ The maximum number of notes to show in the quick access notes section.
 Defaults to `4`.
 
 
+## FLATNOTES_HOST
+
+Applicable to the Docker image only.
+
+Defines the host flatnotes will bind to _inside_ the container.
+
+Defaults to `0.0.0.0` if not provided.
+
+
 ## FLATNOTES_PORT
 
 Applicable to the Docker image only.
