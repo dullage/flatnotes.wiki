@@ -16,3 +16,5 @@ Tags are indexed separately from the rest of the content and so can be searched 
 A valid tag should always start with a `#` symbol followed immediately by 1 or more of the following characters: `a-Z`, `A-Z`, `0-9`, `_` or `-`.
 
 Tags are case-insensitive, so `#work` is considered the same as `#Work` and `#WORK`.
+
+You can search for notes without _any_ tags using the search term `NOT tags:*`.
